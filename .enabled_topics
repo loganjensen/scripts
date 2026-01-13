@@ -1,0 +1,7 @@
+# Enabled topics - uncomment to enable
+# Lines starting with # are comments
+
+shell
+laravel
+node
+git
